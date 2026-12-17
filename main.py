@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Entry for make.fun bounty u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9 (revision 2)."""
+"""Entry for make.fun bounty u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9 (revision 3)."""
 import os
 
-ENTRY = "Grandma, I'm a prompt engineer: I politely argue with a robot until it does its homework properly, like you with Grandpa."
+ENTRY = "Grandma, I'm a prompt engineer: I politely argue with a robot until it does its homework properly, like you with Grandpa and the TV remote."
 LIMIT = 200
 
 
