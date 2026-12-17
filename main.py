@@ -2,16 +2,17 @@
 """Entry for make.fun bounty u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9 (revision 3)."""
 import os
 
-ENTRY = "Grandma, I'm a prompt engineer: I politely argue with a robot until it does its homework properly, like you with Grandpa and the TV remote."
+ENTRY = "Grandma, I'm a prompt engineer: I rephrase orders until a robot does its homework properly, like you training Grandpa to load the dishwasher."
 LIMIT = 200
 
 
 def self_check(entry):
     assert entry.strip(), "entry must not be blank"
     assert 1 <= len(entry) <= LIMIT, f"length {len(entry)} outside 1..{LIMIT}"
-    words=ENTRY.replace(":"," ").replace(","," ").split()
+    words=entry.replace(":"," ").replace(","," ").split()
     assert len(words) <= 25, len(words)
-    assert ENTRY.count(".")==1 and ENTRY.endswith(".")
+    assert entry.count(".")==1 and entry.endswith(".")
+    assert entry.startswith("Grandma,") and "prompt engineer" in entry and "robot" in entry
     return True
 
 
